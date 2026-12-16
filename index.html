@@ -160,10 +160,11 @@ td strong{color:var(--ink)}
 .scen-row button[aria-pressed="true"]{background:var(--blue-strong);color:#fff}
 .scen-row button small{display:block;font-weight:400;color:inherit;opacity:.85}
 .surg-grid{display:grid;grid-template-columns:minmax(320px,500px) 1fr;gap:18px;align-items:start}
-.surg-stage{position:relative;height:600px;border-radius:16px;background:#04101f;border:1px solid var(--line-soft);overflow:hidden;box-shadow:inset 0 0 90px rgba(0,0,0,.55)}
-.surg-figure{position:absolute;inset:0}
-.surg-figure img.surg-photo{width:100%;height:100%;display:block;pointer-events:none;object-fit:cover;object-position:50% 42%}
-.or-light{position:absolute;inset:0;pointer-events:none;z-index:2;background:radial-gradient(ellipse 75% 34% at 50% -6%,rgba(255,255,255,.34),rgba(255,255,255,0) 62%),linear-gradient(180deg,rgba(4,12,24,0) 55%,rgba(4,12,24,.52) 100%)}
+.surg-stage{position:relative;height:600px;border-radius:16px;background:#0a2a4d;border:1px solid var(--line-soft);overflow:hidden;box-shadow:inset 0 0 36px rgba(0,0,0,.25)}
+.surg-figure{position:absolute;inset:0;z-index:1;overflow:hidden;background:#0a2a4d}
+.surg-figure img.surg-photo{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none;object-fit:cover;object-position:50% 42%;background:#0a2a4d}
+.surg-figure .zoneLayer{position:absolute;inset:0;z-index:3}
+.or-light{position:absolute;inset:0;pointer-events:none;z-index:2;background:radial-gradient(ellipse 75% 34% at 50% -6%,rgba(255,255,255,.15),rgba(255,255,255,0) 62%),linear-gradient(180deg,rgba(4,12,24,0) 64%,rgba(4,12,24,.26) 100%)}
 .or-tag{position:absolute;z-index:5;background:rgba(4,16,32,.78);border:1px solid rgba(160,205,255,.45);color:#dff0ff;font-weight:800;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;padding:6px 11px;border-radius:999px;pointer-events:none;backdrop-filter:blur(4px)}
 .or-tag.live{top:12px;left:12px}
 .or-tag.live i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff5f5f;margin-right:7px;animation:blink 1.6s infinite}
@@ -754,6 +755,36 @@ footer ul{padding-left:18px}
       <div class="kicker">Health Topics — Diabetes</div>
       <h2>Diabetes — handling it day by day</h2>
       <p>Diabetes means the body does not make enough insulin, or does not use insulin well, so blood sugar (glucose) stays too high. Over time high blood sugar damages blood vessels and nerves — which is why daily habits plus regular medical checks matter so much. Educational information only — not medical advice and not a diagnosis. Your own targets and medicines are set with your doctor.</p>
+    </div>
+    <div class="panel" style="margin-top:18px"><h3>What causes it — the three kinds</h3>
+      <p style="color:var(--ink-dim);margin:8px 0 0">Diabetes is not one single condition. There are three main kinds, and they begin in different ways — which is why the cause, and the right response, depends on the kind a person has.</p>
+      <h4 style="color:var(--blue);margin:16px 0 0;font-size:.85rem;letter-spacing:.09em;text-transform:uppercase">Type 1 — the immune system turns on the pancreas</h4>
+      <ul>
+        <li><strong>An autoimmune problem:</strong> the immune system mistakenly attacks and destroys the cells in the pancreas that make insulin, so the body makes little or none.</li>
+        <li><strong>Not caused by food, sugar, or anything the person did</strong> — nobody gives themselves type 1 diabetes.</li>
+        <li><strong>Genes play a part,</strong> and something in the environment — possibly a virus — may trigger the attack in people who are susceptible.</li>
+        <li>It usually starts in <strong>children and young adults</strong>, though it can appear at any age.</li>
+      </ul>
+      <h4 style="color:var(--blue);margin:16px 0 0;font-size:.85rem;letter-spacing:.09em;text-transform:uppercase">Type 2 — the body stops responding to insulin</h4>
+      <p style="color:var(--ink-dim);margin:8px 0 0">The most common kind — about 9 in 10 cases of diabetes. The body still makes insulin but stops responding to it properly (called <strong>insulin resistance</strong>), and over time the pancreas cannot make enough to keep up, so blood sugar climbs. What raises the risk:</p>
+      <ul>
+        <li><strong>Family history</strong> — a parent or sibling with type 2 diabetes raises your risk a lot.</li>
+        <li><strong>Excess weight, especially carried around the belly</strong> — the strongest everyday driver of insulin resistance.</li>
+        <li><strong>Inactivity</strong> — muscles that are not used take up less sugar from the blood.</li>
+        <li><strong>Age</strong> — risk climbs after 45, though it is showing up in younger people more often now.</li>
+        <li><strong>Diet patterns over years</strong> — heavy use of sugary drinks, refined carbohydrates, and processed food pushes weight and insulin resistance up.</li>
+        <li><strong>High blood pressure and abnormal cholesterol</strong> — these travel together with type 2 diabetes as part of the same metabolic picture.</li>
+        <li><strong>Prediabetes</strong> — blood sugar already above normal but not yet in the diabetes range. This is the warning stage, where lifestyle changes can still prevent or delay type 2 diabetes.</li>
+        <li><strong>Gestational diabetes in a past pregnancy</strong> — it raises the later risk of type 2 diabetes (see below).</li>
+        <li><strong>Background</strong> — risk is higher in people of African American, Hispanic/Latino, Native American, and South Asian heritage.</li>
+      </ul>
+      <h4 style="color:var(--blue);margin:16px 0 0;font-size:.85rem;letter-spacing:.09em;text-transform:uppercase">Gestational diabetes — during pregnancy</h4>
+      <ul>
+        <li>Appears <strong>during pregnancy</strong>, when hormones made by the placenta block how well insulin works, and the pancreas cannot always make enough extra insulin to overcome that.</li>
+        <li>It <strong>usually goes away after the baby is born</strong> — but it raises the later risk of type 2 diabetes for both the mother and the child, so follow-up blood-sugar checks after pregnancy matter.</li>
+      </ul>
+      <p style="color:var(--ink-dim);margin:10px 0 0">Plain version: type 1 is the immune system turning on the pancreas — nobody's fault. Type 2 is mostly genes plus years of weight, inactivity, and diet wearing down how the body handles insulin — which is why the daily steps below genuinely work against it.</p>
+      <p class="src">Sources: National Institute of Diabetes and Digestive and Kidney Diseases (NIH), “Managing Diabetes” — <a href="https://www.niddk.nih.gov/health-information/diabetes/overview/managing-diabetes" target="_blank" rel="noopener">niddk.nih.gov</a> · Centers for Disease Control and Prevention, “Living With Diabetes” — <a href="https://www.cdc.gov/diabetes/living-with/index.html" target="_blank" rel="noopener">cdc.gov/diabetes</a> · American Diabetes Association, “Living With Diabetes” — <a href="https://diabetes.org/living-with-diabetes" target="_blank" rel="noopener">diabetes.org</a> · MedlinePlus (U.S. National Library of Medicine), “Diabetes” — <a href="https://medlineplus.gov/diabetes.html" target="_blank" rel="noopener">medlineplus.gov/diabetes.html</a></p>
     </div>
     <div class="grid2">
       <div class="panel"><h3>Every day — the daily steps</h3>
